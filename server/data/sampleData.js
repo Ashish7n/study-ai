@@ -15,7 +15,7 @@ const student = {
 // id, title, subject, status, priority and dueDate.
 const tasks = [
     {
-        id:T-1,
+        id:"T-1",
         title:"Learn the dp",
         subject:"DSA",
         status:"Started",
@@ -23,7 +23,7 @@ const tasks = [
         dueDate:"2026-12-06"
     },
     {
-        id:T-2,
+        id:"T-2",
         title:"Focus on basics",
         subject:"JavaScript",
         status:"Completed",
@@ -31,7 +31,7 @@ const tasks = [
         dueDate:"2026-12-06"
     },
     {
-        id:T-3,
+        id:"T-3",
         title:"Matrix multiplication practice",
         subject:"Maths",
         status:"Completed",
@@ -39,7 +39,7 @@ const tasks = [
         dueDate:"2026-12-06"
     },
     {
-        id:T-4,
+        id:"T-4",
         title:"Start the loops",
         subject:"JavaScript",
         status:"Started",
